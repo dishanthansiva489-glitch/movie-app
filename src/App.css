@@ -1,0 +1,121 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* App background */
+.app {
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Dark mode */
+.app.dark {
+  background-color: #111827;
+}
+
+/* Card */
+.card {
+  width: 350px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.app.dark .card {
+  background-color: #1f2933;
+  color: white;
+}
+
+/* Heading */
+.card h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Input section */
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.input-box button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Theme button */
+.theme-btn {
+  width: 100%;
+  margin-bottom: 15px;
+  background-color: #22c55e;
+  color: white;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Movie item */
+.movie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e5e7eb;
+  padding: 8px;
+  border-radius: 5px;
+  margin-bottom: 8px;
+}
+
+.app.dark .movie {
+  background-color: #374151;
+}
+
+/* Watched text */
+.watched {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Buttons */
+.movie button {
+  margin-left: 5px;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+.watch-btn {
+  background-color: #facc15;
+}
+
+.remove-btn {
+  background-color: #ef4444;
+}
+
+/* Stats */
+.stats {
+  margin-top: 15px;
+  text-align: center;
+}
